@@ -1,0 +1,110 @@
+[
+  {
+    "id": "faq-01",
+    "q": "What items are prohibited inside the stadium?",
+    "a": "Prohibited items include: outside food and beverages (sealed water bottles up to 500ml allowed), large bags (max 12\"×6\"×12\" clear bag policy), weapons of any kind, drones, laser pointers, and fireworks. Full list at FIFA official site.",
+    "tags": ["security", "bags", "entry", "prohibited"]
+  },
+  {
+    "id": "faq-02",
+    "q": "How early should I arrive before kickoff?",
+    "a": "Arrive at least 2 hours before kickoff. Gates open 3 hours before the match. Security lines can be long for high-profile matches — arriving 2.5 hours early is recommended for comfort.",
+    "tags": ["arrival", "timing", "entry", "gates"]
+  },
+  {
+    "id": "faq-03",
+    "q": "Are there accessible facilities for fans with disabilities?",
+    "a": "Yes. All stadiums have wheelchair-accessible seating sections (ADA-100), accessible restrooms on every level, and step-free routes from Gate B. Sensory rooms are available for fans with sensory sensitivities. Contact stadium accessibility services in advance to arrange specific accommodations.",
+    "tags": ["accessibility", "wheelchair", "ADA", "disability", "sensory"]
+  },
+  {
+    "id": "faq-04",
+    "q": "Can I bring my baby or young child? Are there family facilities?",
+    "a": "Children are welcome. Nursing/family rooms are available at Gate B in all stadiums. Stroller parking is available near accessible entrances. Children under 3 with a valid ticket may attend; check FIFA ticketing for under-3 policy.",
+    "tags": ["family", "children", "baby", "nursing", "stroller"]
+  },
+  {
+    "id": "faq-05",
+    "q": "Is there halal food available at the stadiums?",
+    "a": "Yes, halal-certified food options are available at all four host stadiums. Look for signage at food concession stands — halal options are marked. Vegetarian and vegan options are also widely available.",
+    "tags": ["food", "halal", "vegetarian", "vegan", "dietary"]
+  },
+  {
+    "id": "faq-06",
+    "q": "What is the best way to get to MetLife Stadium in New Jersey?",
+    "a": "The best option is NJ Transit's Meadowlands Rail Line from Penn Station — direct service, ~25 minutes, and free with your match ticket on match days. Buses from Port Authority Bus Terminal also run every 15 minutes. Driving is possible but expect heavy congestion.",
+    "tags": ["transit", "MetLife", "New York", "New Jersey", "transport", "train"]
+  },
+  {
+    "id": "faq-07",
+    "q": "What is the best way to get to SoFi Stadium in Los Angeles?",
+    "a": "Take the Metro C Line (Green Line) to Fairview Heights Station — it's a 10-minute walk to Gate A and is free with your match ticket on match days. Rideshare drop-off at Hollywood Park is also convenient. Driving is not recommended due to parking costs and traffic.",
+    "tags": ["transit", "SoFi", "Los Angeles", "Metro", "transport", "train"]
+  },
+  {
+    "id": "faq-08",
+    "q": "How do I get to AT&T Stadium in Dallas?",
+    "a": "Take the Trinity Railway Express (TRE) to CentrePort Station — a free shuttle runs directly to Gate A on match days. The TRE connects from Dallas Union Station and Fort Worth. Cost is $2.50 each way. Driving is possible but parking is $60–100.",
+    "tags": ["transit", "AT&T Stadium", "Dallas", "TRE", "transport", "train"]
+  },
+  {
+    "id": "faq-09",
+    "q": "How do I get to Hard Rock Stadium in Miami?",
+    "a": "Take the Metrorail to Opa-locka Station, then board the free official match-day shuttle to Gate B — total journey is about 35 minutes from Downtown Miami. Bus routes 22 and 27 also serve the area. Driving is possible with parking at $50–90.",
+    "tags": ["transit", "Hard Rock", "Miami", "Metrorail", "transport", "bus"]
+  },
+  {
+    "id": "faq-10",
+    "q": "Can I refill my water bottle at the stadium?",
+    "a": "Yes! Free water refill stations are available on all concourse levels at every stadium. We encourage fans to bring a reusable bottle (empty, up to 500ml) to reduce single-use plastic waste.",
+    "tags": ["water", "sustainability", "refill", "bottle", "hydration"]
+  },
+  {
+    "id": "faq-11",
+    "q": "What languages does the fan assistant support?",
+    "a": "MatchDay AI supports all major languages including English, Spanish, French, Portuguese, Arabic, German, Japanese, and more. Simply type or speak your question in your preferred language and the assistant will respond in kind.",
+    "tags": ["language", "multilingual", "español", "français", "português", "عربي"]
+  },
+  {
+    "id": "faq-12",
+    "q": "¿Hay servicios en español en los estadios? (Are there Spanish-language services?)",
+    "a": "Sí. Todos los estadios cuentan con personal bilingüe (inglés/español) en los puntos de información. La aplicación MatchDay AI responde en español. Los menús de comida también están disponibles en español.",
+    "tags": ["español", "spanish", "idioma", "language", "bilingual"]
+  },
+  {
+    "id": "faq-13",
+    "q": "Y a-t-il des services en français aux stades? (Are there French-language services?)",
+    "a": "Oui. Le personnel d'information parle anglais et espagnol principalement, mais l'assistant MatchDay AI répond en français. Des panneaux de signalisation multilingues sont disponibles dans tous les stades.",
+    "tags": ["français", "french", "langue", "language"]
+  },
+  {
+    "id": "faq-14",
+    "q": "Where is the nearest first aid station?",
+    "a": "First aid stations are located at the Gate A lobby and on the Club Level (Section 200s) in all stadiums. Look for the red cross signage on concourse maps. Stadium staff can escort you to the nearest station if needed.",
+    "tags": ["first aid", "medical", "health", "emergency"]
+  },
+  {
+    "id": "faq-15",
+    "q": "Is there a lost and found?",
+    "a": "Yes. Lost and found is located at the main information desk near Gate A. Items found after the event are held for 30 days. Contact the stadium's guest services line for items lost after you've left.",
+    "tags": ["lost and found", "lost", "found", "guest services"]
+  },
+  {
+    "id": "faq-16",
+    "q": "What sustainability initiatives are in place at the stadiums?",
+    "a": "All stadiums offer: free water refill stations to reduce plastic, recycling and composting bins throughout concourses, public transit incentives (free rail with match ticket), solar-powered operations at SoFi Stadium, and plant-based food options. Please sort waste into the correct bins labeled Recycle, Compost, and Trash.",
+    "tags": ["sustainability", "green", "environment", "recycling", "carbon", "transit"]
+  },
+  {
+    "id": "faq-17",
+    "q": "What is the bag policy?",
+    "a": "Only clear bags are allowed: max 12\"×6\"×12\" (approximately 30×15×30 cm). One small clutch purse (max 4.5\"×6.5\") is permitted per person. Diaper bags are allowed for families with infants. All bags are subject to search at entry gates.",
+    "tags": ["bag", "policy", "clear bag", "entry", "security"]
+  },
+  {
+    "id": "faq-18",
+    "q": "Onde fica o banheiro mais próximo? (Where is the nearest restroom?)",
+    "a": "Os banheiros estão localizados em todos os andares do estádio, próximos a cada seção. Banheiros acessíveis estão disponíveis em cada andar. Procure os sinais brancos e azuis no corredor (concourse).",
+    "tags": ["restroom", "banheiro", "português", "portuguese", "accessible"]
+  }
+]

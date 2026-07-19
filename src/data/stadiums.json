@@ -1,0 +1,121 @@
+[
+  {
+    "id": "nyc-metlife",
+    "name": "MetLife Stadium",
+    "city": "New York / New Jersey",
+    "cityId": "nyc",
+    "capacity": 82500,
+    "address": "1 MetLife Stadium Dr, East Rutherford, NJ 07073",
+    "gates": [
+      { "id": "A", "label": "Gate A — North", "nearestTransit": "NJ Transit Bus Stop 1" },
+      { "id": "B", "label": "Gate B — South (Accessible)", "nearestTransit": "NJ Transit Bus Stop 2", "accessible": true },
+      { "id": "C", "label": "Gate C — East", "nearestTransit": "Meadowlands Rail Station" },
+      { "id": "D", "label": "Gate D — West (VIP)", "nearestTransit": "NJ Transit Bus Stop 3" }
+    ],
+    "sections": [
+      { "id": "100", "level": "Field Level", "type": "general" },
+      { "id": "200", "level": "Club Level", "type": "premium" },
+      { "id": "300", "level": "Upper Deck", "type": "general" },
+      { "id": "ADA-100", "level": "Field Level", "type": "accessible", "notes": "Wheelchair accessible, companion seating available" }
+    ],
+    "accessibleEntrances": ["Gate B"],
+    "amenities": [
+      { "type": "restroom", "locations": ["Every 100-section concourse"], "accessible": true },
+      { "type": "food", "locations": ["Section 112", "Section 125", "Club Level"], "halal": true, "vegetarian": true },
+      { "type": "firstAid", "locations": ["Gate A lobby", "Section 210"] },
+      { "type": "sensoryRoom", "location": "Section 108 — quiet room for sensory-sensitive fans" },
+      { "type": "nursing", "location": "Gate B — family room" },
+      { "type": "water", "locations": ["All concourses — free refill stations"] }
+    ],
+    "matches": ["match-01", "match-05", "match-final"]
+  },
+  {
+    "id": "dal-attstadium",
+    "name": "AT&T Stadium",
+    "city": "Dallas",
+    "cityId": "dallas",
+    "capacity": 80000,
+    "address": "1 AT&T Way, Arlington, TX 76011",
+    "gates": [
+      { "id": "A", "label": "Gate A — North Plaza", "nearestTransit": "Trinity Railway Express (CentrePort)" },
+      { "id": "B", "label": "Gate B — South (Accessible)", "nearestTransit": "Shuttle from CentrePort", "accessible": true },
+      { "id": "C", "label": "Gate C — East Suites", "nearestTransit": "VIP parking C" },
+      { "id": "D", "label": "Gate D — West Fan Plaza", "nearestTransit": "Shuttle from Lot D" }
+    ],
+    "sections": [
+      { "id": "100", "level": "Lower Bowl", "type": "general" },
+      { "id": "200", "level": "Suite Level", "type": "premium" },
+      { "id": "300", "level": "Upper Bowl", "type": "general" },
+      { "id": "ADA-100", "level": "Lower Bowl", "type": "accessible", "notes": "Ramp access from Gate B; companion seats included" }
+    ],
+    "accessibleEntrances": ["Gate B"],
+    "amenities": [
+      { "type": "restroom", "locations": ["Every section concourse"], "accessible": true },
+      { "type": "food", "locations": ["Section 110", "Section 130", "Suite Level Lounge"], "halal": true, "vegetarian": true },
+      { "type": "firstAid", "locations": ["Gate A concourse", "Section 205"] },
+      { "type": "sensoryRoom", "location": "Section 102 — sensory-friendly zone with reduced lighting" },
+      { "type": "water", "locations": ["All concourses — free refill stations"] }
+    ],
+    "matches": ["match-02", "match-06", "match-sf1"]
+  },
+  {
+    "id": "la-sofistadium",
+    "name": "SoFi Stadium",
+    "city": "Los Angeles",
+    "cityId": "la",
+    "capacity": 70240,
+    "address": "1001 S Prairie Ave, Inglewood, CA 90301",
+    "gates": [
+      { "id": "A", "label": "Gate A — North (Main)", "nearestTransit": "Metro C Line — Fairview Heights Station" },
+      { "id": "B", "label": "Gate B — South (Accessible)", "nearestTransit": "Metro C Line — Fairview Heights Station", "accessible": true },
+      { "id": "C", "label": "Gate C — East Premium", "nearestTransit": "Rideshare drop-off Zone C" },
+      { "id": "D", "label": "Gate D — West Fan Walk", "nearestTransit": "Shuttle from Hollywood Park" }
+    ],
+    "sections": [
+      { "id": "100", "level": "Field Level", "type": "general" },
+      { "id": "200", "level": "Club Level", "type": "premium" },
+      { "id": "300", "level": "Upper Deck", "type": "general" },
+      { "id": "ADA-100", "level": "Field Level", "type": "accessible", "notes": "Step-free route from Gate B via elevator to all levels" }
+    ],
+    "accessibleEntrances": ["Gate B"],
+    "amenities": [
+      { "type": "restroom", "locations": ["Every concourse level"], "accessible": true },
+      { "type": "food", "locations": ["Section 105", "Section 120", "Club Lounge"], "halal": true, "vegetarian": true, "vegan": true },
+      { "type": "firstAid", "locations": ["Gate A lobby", "Section 220"] },
+      { "type": "sensoryRoom", "location": "Section 109 — noise-reduced viewing lounge" },
+      { "type": "nursing", "location": "Gate B — family suite" },
+      { "type": "water", "locations": ["All concourses — free refill stations"] }
+    ],
+    "matches": ["match-03", "match-07", "match-sf2"]
+  },
+  {
+    "id": "mia-hardrock",
+    "name": "Hard Rock Stadium",
+    "city": "Miami",
+    "cityId": "miami",
+    "capacity": 65326,
+    "address": "347 Don Shula Dr, Miami Gardens, FL 33056",
+    "gates": [
+      { "id": "A", "label": "Gate A — North (Main)", "nearestTransit": "Broward County Transit Route 22" },
+      { "id": "B", "label": "Gate B — South (Accessible)", "nearestTransit": "Shuttle from Metrorail Opa-locka", "accessible": true },
+      { "id": "C", "label": "Gate C — East Club", "nearestTransit": "VIP parking East" },
+      { "id": "D", "label": "Gate D — West Fan Entry", "nearestTransit": "Shuttle from Lot W" }
+    ],
+    "sections": [
+      { "id": "100", "level": "Lower Bowl", "type": "general" },
+      { "id": "200", "level": "Club Level", "type": "premium" },
+      { "id": "300", "level": "Upper Deck", "type": "general" },
+      { "id": "ADA-100", "level": "Lower Bowl", "type": "accessible", "notes": "Accessible via Gate B; elevator to all levels; shaded seating available" }
+    ],
+    "accessibleEntrances": ["Gate B"],
+    "amenities": [
+      { "type": "restroom", "locations": ["Every section concourse"], "accessible": true },
+      { "type": "food", "locations": ["Section 115", "Section 128", "Club Level"], "halal": true, "vegetarian": true, "latin": true },
+      { "type": "firstAid", "locations": ["Gate A lobby", "Section 215"] },
+      { "type": "sensoryRoom", "location": "Section 103 — quiet fan zone" },
+      { "type": "cooling", "location": "All concourses — misting fans and cooling stations" },
+      { "type": "water", "locations": ["All concourses — free refill stations"] }
+    ],
+    "matches": ["match-04", "match-08", "match-3rd"]
+  }
+]

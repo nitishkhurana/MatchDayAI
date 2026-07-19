@@ -1,0 +1,98 @@
+[
+  {
+    "matchId": "match-01",
+    "stage": "Group Stage — Group A",
+    "teams": ["Brazil", "Germany"],
+    "stadiumId": "nyc-metlife",
+    "datetime": "2026-06-11T19:00:00-04:00",
+    "localTime": "7:00 PM EDT"
+  },
+  {
+    "matchId": "match-02",
+    "stage": "Group Stage — Group B",
+    "teams": ["France", "Argentina"],
+    "stadiumId": "dal-attstadium",
+    "datetime": "2026-06-12T20:00:00-05:00",
+    "localTime": "8:00 PM CDT"
+  },
+  {
+    "matchId": "match-03",
+    "stage": "Group Stage — Group C",
+    "teams": ["Spain", "Mexico"],
+    "stadiumId": "la-sofistadium",
+    "datetime": "2026-06-13T17:00:00-07:00",
+    "localTime": "5:00 PM PDT"
+  },
+  {
+    "matchId": "match-04",
+    "stage": "Group Stage — Group D",
+    "teams": ["USA", "England"],
+    "stadiumId": "mia-hardrock",
+    "datetime": "2026-06-14T16:00:00-04:00",
+    "localTime": "4:00 PM EDT"
+  },
+  {
+    "matchId": "match-05",
+    "stage": "Group Stage — Group A",
+    "teams": ["Brazil", "Portugal"],
+    "stadiumId": "nyc-metlife",
+    "datetime": "2026-06-18T19:00:00-04:00",
+    "localTime": "7:00 PM EDT"
+  },
+  {
+    "matchId": "match-06",
+    "stage": "Group Stage — Group B",
+    "teams": ["France", "Netherlands"],
+    "stadiumId": "dal-attstadium",
+    "datetime": "2026-06-19T20:00:00-05:00",
+    "localTime": "8:00 PM CDT"
+  },
+  {
+    "matchId": "match-07",
+    "stage": "Group Stage — Group C",
+    "teams": ["Spain", "Japan"],
+    "stadiumId": "la-sofistadium",
+    "datetime": "2026-06-20T17:00:00-07:00",
+    "localTime": "5:00 PM PDT"
+  },
+  {
+    "matchId": "match-08",
+    "stage": "Group Stage — Group D",
+    "teams": ["USA", "Uruguay"],
+    "stadiumId": "mia-hardrock",
+    "datetime": "2026-06-21T16:00:00-04:00",
+    "localTime": "4:00 PM EDT"
+  },
+  {
+    "matchId": "match-sf1",
+    "stage": "Semi-Final 1",
+    "teams": ["TBD", "TBD"],
+    "stadiumId": "dal-attstadium",
+    "datetime": "2026-07-07T20:00:00-05:00",
+    "localTime": "8:00 PM CDT"
+  },
+  {
+    "matchId": "match-sf2",
+    "stage": "Semi-Final 2",
+    "teams": ["TBD", "TBD"],
+    "stadiumId": "la-sofistadium",
+    "datetime": "2026-07-08T20:00:00-07:00",
+    "localTime": "8:00 PM PDT"
+  },
+  {
+    "matchId": "match-3rd",
+    "stage": "Third Place",
+    "teams": ["TBD", "TBD"],
+    "stadiumId": "mia-hardrock",
+    "datetime": "2026-07-14T15:00:00-04:00",
+    "localTime": "3:00 PM EDT"
+  },
+  {
+    "matchId": "match-final",
+    "stage": "Final",
+    "teams": ["TBD", "TBD"],
+    "stadiumId": "nyc-metlife",
+    "datetime": "2026-07-19T18:00:00-04:00",
+    "localTime": "6:00 PM EDT"
+  }
+]

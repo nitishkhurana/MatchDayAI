@@ -1,0 +1,146 @@
+{
+  "nyc": [
+    {
+      "mode": "Rail",
+      "route": "NJ Transit — Meadowlands Rail",
+      "notes": "Direct service from Penn Station (NY) on match days. ~25 min journey. Runs every 30 min before/after match. Free with match ticket.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 0
+    },
+    {
+      "mode": "Bus",
+      "route": "NJ Transit Express Bus — Routes 190, 320",
+      "notes": "From Port Authority Bus Terminal, Manhattan. ~45 min. Runs every 15 min on match days.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 4
+    },
+    {
+      "mode": "Car",
+      "route": "I-95 / Route 3 to MetLife",
+      "notes": "Parking lots open 4 hrs before kickoff. $50–80 per match day. Expect heavy congestion 2 hrs before/after match.",
+      "accessible": false,
+      "co2Saving": "low",
+      "costUSD": 65
+    },
+    {
+      "mode": "Rideshare",
+      "route": "Uber/Lyft — designated drop-off Zone C",
+      "notes": "Designated rideshare zone on Stadium Dr east side. Surge pricing expected. Book early.",
+      "accessible": false,
+      "co2Saving": "medium",
+      "costUSD": 35
+    }
+  ],
+  "dallas": [
+    {
+      "mode": "Rail",
+      "route": "Trinity Railway Express (TRE) — CentrePort Station",
+      "notes": "Runs from Dallas Union Station and Fort Worth T&P. ~30 min from Dallas. Free shuttle to stadium gate. $2.50 each way.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 3
+    },
+    {
+      "mode": "Bus",
+      "route": "DART Bus — Routes 405 / 408",
+      "notes": "Connections from downtown Dallas to CentrePort TRE. Allow 50 min total travel time.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 3
+    },
+    {
+      "mode": "Car",
+      "route": "I-30 / SH-360 to AT&T Stadium",
+      "notes": "Parking $60–100. Arrive 2+ hrs early. Cowboys Way parking deck is closest and accessible.",
+      "accessible": false,
+      "co2Saving": "low",
+      "costUSD": 80
+    },
+    {
+      "mode": "Rideshare",
+      "route": "Uber/Lyft — designated Zone D East",
+      "notes": "Drop-off at East Plaza Rd. Heavy demand post-match. Pre-schedule pickup.",
+      "accessible": false,
+      "co2Saving": "medium",
+      "costUSD": 25
+    }
+  ],
+  "la": [
+    {
+      "mode": "Metro",
+      "route": "Metro C Line (Green) — Fairview Heights Station",
+      "notes": "Direct connection from Downtown LA, LAX, and Long Beach. 10-min walk to Gate A. Free with match ticket on match days.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 0
+    },
+    {
+      "mode": "Bus",
+      "route": "Big Blue Bus Line 3 / Metro Bus 115",
+      "notes": "From Santa Monica and Culver City. Enhanced frequency on match days every 10 min.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 2
+    },
+    {
+      "mode": "Car",
+      "route": "I-405 / Prairie Ave to SoFi Stadium",
+      "notes": "Parking $65–120. Book online in advance via SoFi app. Accessible parking close to Gate B.",
+      "accessible": false,
+      "co2Saving": "low",
+      "costUSD": 90
+    },
+    {
+      "mode": "Rideshare",
+      "route": "Uber/Lyft — Hollywood Park drop-off",
+      "notes": "Free shuttle from Hollywood Park Transit Hub to Gate D. Recommended over direct stadium drop-off.",
+      "accessible": false,
+      "co2Saving": "medium",
+      "costUSD": 30
+    },
+    {
+      "mode": "Bike",
+      "route": "Metro Bike Share / personal bike",
+      "notes": "Secure bike parking at Gate A and Gate C. Bike lanes along Prairie Ave. Limited spots — arrive early.",
+      "accessible": false,
+      "co2Saving": "highest",
+      "costUSD": 4
+    }
+  ],
+  "miami": [
+    {
+      "mode": "Rail",
+      "route": "Metrorail — Opa-locka Station + Shuttle",
+      "notes": "Take Metrorail to Opa-locka Station, then free official match-day shuttle to Gate B. Total ~35 min from Downtown Miami.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 2
+    },
+    {
+      "mode": "Bus",
+      "route": "Broward County Transit Route 22 / MDT Route 27",
+      "notes": "Bus routes from Miami Beach and Downtown Miami. Enhanced service on match days. $2.25 each way.",
+      "accessible": true,
+      "co2Saving": "high",
+      "costUSD": 3
+    },
+    {
+      "mode": "Car",
+      "route": "I-95 N / NW 199th St to Hard Rock Stadium",
+      "notes": "Parking $50–90. Accessible parking Lot J close to Gate B. Expect heat — arrive hydrated.",
+      "accessible": false,
+      "co2Saving": "low",
+      "costUSD": 70
+    },
+    {
+      "mode": "Rideshare",
+      "route": "Uber/Lyft — designated East Lot drop-off",
+      "notes": "Designated zone at Gate A East. Pre-schedule ride back — demand surges 30 min after final whistle.",
+      "accessible": false,
+      "co2Saving": "medium",
+      "costUSD": 28
+    }
+  ]
+}
