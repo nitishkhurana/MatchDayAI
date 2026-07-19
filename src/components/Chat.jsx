@@ -69,13 +69,13 @@ export default function Chat() {
         body: JSON.stringify({ message, history: apiHistory }),
       })
       const data = await res.json()
-      if (!res.ok) throw new Error(data.error || 'Request failed')
+      if (!res.ok) throw new Error(data.error || `Server error ${res.status}`)
       setHistory(h => [...h, { role: 'assistant', content: data.reply }])
     } catch (err) {
       setError(err.message)
       setHistory(h => [...h, {
         role: 'assistant',
-        content: "⚠️ Sorry, I couldn't reach the server. Please try again in a moment.",
+        content: `⚠️ Error: ${err.message}. Check that LLM_API_KEY is set in Vercel environment variables.`,
       }])
     } finally {
       setLoading(false)
