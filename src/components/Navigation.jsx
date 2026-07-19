@@ -45,8 +45,9 @@ export default function Navigation() {
 
         {/* Stadium picker */}
         <div className="space-y-1.5">
-          <label className="text-xs text-gray-400 font-medium uppercase tracking-wide">Stadium</label>
+          <label htmlFor="stadium-select" className="text-xs text-gray-400 font-medium uppercase tracking-wide">Stadium</label>
           <select
+            id="stadium-select"
             value={stadiumId}
             onChange={e => setStadiumId(e.target.value)}
             className="w-full bg-gray-800 text-white rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-red-500"
